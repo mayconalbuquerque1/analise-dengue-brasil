@@ -17,10 +17,12 @@ entre os estados e ao longo do tempo.
   parte dos casos.
 - **São Paulo liderou em 2023**, com **198.774 infecções**, cerca de **32%** das
   618 mil do país, seguido por Minas Gerais e Santa Catarina.
+- **O pico da série também é de São Paulo:** 286 mil infecções em 2015.
 - **Sul e Sudeste concentraram os casos em 2023**, à frente do Norte e Nordeste.
 - **Leve tendência de alta** ao longo da década, com muita variação entre os anos.
-- **Qualidade dos dados:** o Espírito Santo aparece com zero casos em 2023, o que
-  indica um provável problema de registro na base.
+- **Qualidade dos dados:** o Espírito Santo registrou milhares de casos por ano até
+  2019, caiu para 268 em 2020 e aparece **zerado de 2021 a 2023**. Isso indica dados
+  faltando na base, e os totais nacionais desses anos estão subestimados.
 
 ![Infecções por estado em 2023](imagens/infeccoes_por_estado_2023.png)
 
@@ -53,7 +55,7 @@ Python · Pandas · NumPy · Matplotlib · Seaborn · Google Colab
 
 - Calcular a taxa de infecção por 100 mil habitantes, com dados de população do IBGE.
 - Analisar a sazonalidade mensal para identificar os meses de pico.
-- Investigar os registros do Espírito Santo.
+- Completar os dados do Espírito Santo de 2020 a 2023 com outra fonte, como o DATASUS.
 
 ## Autor
 
