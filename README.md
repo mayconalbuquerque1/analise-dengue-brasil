@@ -4,8 +4,6 @@ Análise exploratória de **728.772 registros** mensais de infecções por dengu
 municípios brasileiros, de 2013 a 2023, para entender como os casos se distribuem
 entre os estados e ao longo do tempo.
 
-[![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/mayconalbuquerque1/analise-dengue-brasil/blob/main/Dengue_Brasil.ipynb)
-
 ## Perguntas
 
 1. Como a quantidade de infecções varia de um ano para outro?
